@@ -36,7 +36,8 @@
 \RequirePackage{color}
 \RequirePackage{graphicx}
 \usepackage[usenames,dvipsnames]{xcolor}
-\usepackage[scale=0.9]{geometry}
+%\usepackage[scale=0.9]{geometry}
+\usepackage[scale=0.9, tmargin=0.5in, bmargin=0.2in]{geometry}
 
 %tabularx environment
 \usepackage{tabularx}
@@ -62,6 +63,9 @@
 %http://stefano.italians.nl/archives/26
 \titleformat{\section}{\Large\scshape\raggedright}{}{0em}{}[\titlerule]
 \titlespacing{\section}{0pt}{10pt}{10pt}
+
+\titleformat{\subsection}{\large\scshape\raggedright}{}{0em}{}[\titlerule]
+\titlespacing{\subsection}{0pt}{10pt}{10pt}
 
 %for publications
 \usepackage[style=authoryear,sorting=ynt, maxbibnames=2]{biblatex}
@@ -89,31 +93,37 @@
 \Huge{Kirollos Habib}
 \end{center}
 
-\vspace{7.5pt}
+\vspace{7.0pt}
 
 \begin{center}
-  \href{https://github.com/kirollos-ha}
-  {\raisebox{-0.05\height}\faGithub\ kirollos-ha} $|$
-  \href{https://www.linkedin.com/in/kirollos-habib-79154b270/}
-  {\raisebox{-0.05\height}\faLinkedin\ Kirollos Habib} $|$
-  \href{https://kirollos-ha.github.io}
-  {\raisebox{-0.05\height}\faGlobe \ kirollos-ha.github.io} $|$
   \href{mailto:kirollosha@gmail.com}
-  {\raisebox{-0.05\height}\faEnvelope \ kirollosha@gmail.com}  $|$
+  {\raisebox{-0.05\height}\faEnvelope \ kirollosha@gmail.com}  $\ \ | \ \ $
   \href{tel:+393296779549}
-  {\raisebox{-0.05\height}\faMobile \ 3296779549}
+  {\raisebox{-0.05\height}\faMobile \ 3296779549} $\ \ | \ \ $
+  \href{https://github.com/alonzo-bazaar}
+  {\raisebox{-0.05\height}\faGithub\ alonzo-bazaar} $\ \ | \ \ $
+  \href{https://kirollos-ha.github.io}
+  {\raisebox{-0.05\height}\faGlobe \ kirollos-ha.github.io}
 \end{center}
+
+\vspace{-0.5pt}
 
 \section{Istruzione}
 \begin{itemize}
-  \item \textbf{Università degli Studi di Firenze} \hfill \textsc{Firenze} \\ \textit{Laurea Triennale in Ingengeria Informatica} \hfill \textit{2020 -- Presente}
-  \item \textbf{Liceo Scientifico Guido Castelnuovo} \hfill \textsc{Firenze} \\ \textit{Diploma Liceo Scientifico} \hfill \textit{2016 -- 2020}
+  \item \textbf{Università degli Studi di Firenze} \hfill \textsc{Firenze} \\ \textit{Laurea Magistrale in Ingengeria Informatica} \hfill \textit{2024 -- Presente}
+  \item \textbf{Università degli Studi di Firenze} \hfill \textsc{Firenze} \\ \textit{Laurea Triennale in Ingengeria Informatica} \hfill \textit{2020 -- 2024}
 \end{itemize}
 
 \section{Esperienze Lavorative}
 \begin{itemize}
   \item \textbf{Firenze Race Team} \hfill \textsc{Firenze} \\ \textit{Programamtore Reparto Autonomous} \hfill \textit{2022 -- Presente}
-  \item \textbf{Scuola media Masaccio} \hfill \textsc{Firenze} \\ \textit{Tutoraggio Scuole Medie e Auto Compiti per Casa} \hfill \textit{2020}
+    \begin{itemize}
+      \setlength\itemsep{-0.1em}
+      \item Sviluppo programmi per visualizzazione dello stato del sistema autonomo
+      \item Mentoring e lavorare con nuovi membri per familiarizzarli con il software usato dal team
+      \item Sviluppo sistemi di controllo automatico
+      \item Addestramento reti neurali per object detection da parte del veicolo
+    \end{itemize}
 \end{itemize}
 
 \section{Lingue}
@@ -122,27 +132,32 @@
 \item \textbf{Inglese} Livello Madrelingua \\ \textit{Certificato British Institute of Florence livelli B1, C1, e C2}
 \end{itemize}
 
-\section{Competenze organizzative e Gestionali}
+\section{Progetti}
 \begin{itemize}
-\item Automonia organizzativa e di analisi
-\item Precisione, serietà, e puntualità
-\item Capacità di interagire con eventuali clienti
-\item Capacità di lavorare in team ed in autonomia
-\item Capacità di lavorare da remoto
+\item \textbf{Jelly} \hfill \textit{Interpreter Lisp con libreria standard, programmazione funzionale, e interop con java}\\
+  \hfill \href{https://github.com/alonzo-bazaar/jelly-less-proto} {\color{linkcolour}\textsc{alonzo-bazaar/jelly-less-proto}}
+\item \textbf{xml-lisp} \hfill \textit{Libreria per rendering di XML e HTML con variabili e control flow} \\
+  \hfill \href{https://github.com/alonzo-bazaar/xml-lisp}{\color{linkcolour}\textsc{alonzo-bazaar/xml-lisp}}
 \end{itemize}
 
 \section{Conoscenze Informatiche}
 \begin{itemize}
-\item \textbf{linguaggi} C, C++, Java, Rust, Bash, Python, JavaScript, Racket, Scheme, Common Lisp, Prolog
-\item \textbf{Front end} HTML, CSS, SCSS, JavaScript
-\item \textbf{Sistemi} Windows, GNU/Linux (Debian, Ubuntu, Arch, Fedora, $\dots$)
-\item \textbf{Database} SQL, PostgreSQL
-\item \textbf{Paradigmi} Object oriented, Funzionale, e Procedurale
+\item \textbf{linguaggi}\\
+  C, C++, Java, Bash, Python, JavaScript, Scheme, Common Lisp, Emacs Lisp, Haskell, BQN, UIUA\\
+  HTML, CSS, SCSS\\
+  SQL
+  % no rust?
+\item \textbf{Sistemi Operativi} Windows, (GNU/)Linux (Debian, Ubuntu, Arch, Fedora, $\dots$)
 \end{itemize}
-Test Driven Development, \textsc{JUnit}, \textsc{ROS}(Robot Operating System), \textsc{Qt}, \textsc{CMake}, \textsc{Cygwin}, principi \textsc{Agile} e \textsc{SOLID}, Extreme Programming, Design Pattern, Git, \LaTeX , familiarità con \textsc{JSON} e \textsc{XML}, Microsoft Office, LibreOffice.
+\textsc{ROS}(Robot Operating System), \textsc{Qt}, \textsc{CMake}, \textsc{PyTorch}, \textsc{Git}, \LaTeX
+
+\subsection{Certificazioni}
+\begin{itemize}
+\item Corso di sicurezza sul lavoro generale (4 ore)
+\item Patente B
+\end{itemize}
 
 \vfill
-
 {\footnotesize Autorizzo il trattamento dei miei dati personali presenti nel curriculum vitae ai sensi del Decreto Legislativo 2018/101 e del GDPR (Regolamento UE 2016/679)}
 
 \end{document}
