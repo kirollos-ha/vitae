@@ -1,0 +1,163 @@
+%------------------------------------------------------------------------------%
+%  The MIT License (MIT)
+%  
+%  Copyright (c) 2021 Jitin Nair
+%  
+%  Permission is hereby granted, free of charge, to any person obtaining a copy
+%  of this software and associated documentation files (the "Software"), to deal
+%  in the Software without restriction, including without limitation the rights
+%  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+%  copies of the Software, and to permit persons to whom the Software is
+%  furnished to do so, subject to the following conditions:
+%  
+%  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+%  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+%  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+%  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+%  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+%  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+%  THE SOFTWARE.
+%	
+%
+%------------------------------------------------------------------------------%
+
+%------------------------------------------------------------------------------%
+% TEMPLATE PRESA DA
+% https://www.overleaf.com/latex/templates/autocv/scfvqfpxncwb
+%------------------------------------------------------------------------------%
+
+\documentclass[a4paper,12pt]{article}
+
+% packages
+\usepackage{url}
+\usepackage{parskip} 	
+
+%other packages for formatting
+\RequirePackage{color}
+\RequirePackage{graphicx}
+\usepackage[usenames,dvipsnames]{xcolor}
+%\usepackage[scale=0.9]{geometry}
+\usepackage[scale=0.9, tmargin=0.5in, bmargin=0.2in]{geometry}
+
+%tabularx environment
+\usepackage{tabularx}
+
+%for lists within experience section
+\usepackage{enumitem}
+
+% centered version of 'X' col. type
+\newcolumntype{C}{>{\centering\arraybackslash}X} 
+
+%to prevent spillover of tabular into next pages
+\usepackage{supertabular}
+\usepackage{tabularx}
+\newlength{\fullcollw}
+\setlength{\fullcollw}{0.47\textwidth}
+
+%custom \section
+\usepackage{titlesec}				
+\usepackage{multicol}
+\usepackage{multirow}
+
+%CV Sections inspired by: 
+%http://stefano.italians.nl/archives/26
+\titleformat{\section}{\Large\scshape\raggedright}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{10pt}{10pt}
+
+\titleformat{\subsection}{\large\scshape\raggedright}{}{0em}{}[\titlerule]
+\titlespacing{\subsection}{0pt}{10pt}{10pt}
+
+%for publications
+\usepackage[style=authoryear,sorting=ynt, maxbibnames=2]{biblatex}
+
+%Setup hyperref package, and colours for links
+\usepackage[unicode, draft=false]{hyperref}
+\definecolor{linkcolour}{rgb}{0,0.2,0.6}
+\hypersetup{colorlinks,breaklinks,urlcolor=linkcolour,linkcolor=linkcolour}
+\addbibresource{citations.bib}
+\setlength\bibitemsep{1em}
+
+%for social icons
+\usepackage{fontawesome5}
+
+\begin{document}
+
+% non-numbered pages
+\pagestyle{empty} 
+
+%------------------------------------------------------------------------------%
+%	TITLE
+%------------------------------------------------------------------------------%
+\begin{center}
+\Huge{Kirollos Habib}
+\end{center}
+
+\vspace{7.0pt}
+
+\begin{center}
+  \href{mailto:kirollosha@gmail.com}
+  {\raisebox{-0.05\height}\faEnvelope \ kirollosha@gmail.com}  $\ \ | \ \ $
+  \href{tel:+393296779549}
+  {\raisebox{-0.05\height}\faMobile \ 3296779549} $\ \ | \ \ $
+  \href{https://github.com/alonzo-bazaar}
+  {\raisebox{-0.05\height}\faGithub\ alonzo-bazaar} $\ \ | \ \ $
+  \href{https://kirollos-ha.github.io}
+  {\raisebox{-0.05\height}\faGlobe \ kirollos-ha.github.io}
+\end{center}
+
+\vspace{-0.5pt}
+
+\section{Istruzione}
+\begin{itemize}
+  \item \textbf{Università degli Studi di Firenze} \hfill \textsc{Firenze} \\ \textit{Laurea Magistrale in Ingengeria Informatica} \hfill \textit{2024 -- Presente}
+  \item \textbf{Università degli Studi di Firenze} \hfill \textsc{Firenze} \\ \textit{Laurea Triennale in Ingengeria Informatica} \hfill \textit{2020 -- 2024}
+\end{itemize}
+
+\section{Esperienze Lavorative}
+\begin{itemize}
+  \item \textbf{Firenze Race Team} \hfill \textsc{Firenze} \\ \textit{Programamtore Reparti Autonomous ed Embedded} \hfill \textit{2022 -- Presente}
+    \begin{itemize}
+      \setlength\itemsep{-0.1em}
+      % \item Sviluppo programmi per visualizzazione dello stato o della telemetria del sistema autonomo.
+      \item Sviluppo sistemi di data processing e controllo automatico. \hfill \textit{(Python, C++, ROS, Linux)}
+      \item Addestramento e fine tuning di reti neurali per object detection. \hfill \textit{(Python, YOLO)}
+      % \item Sviluppo software embedded per monitoraggio batteria del veicolo. \hfill \textit{(C, FreeRTOS, STM32)}
+      \item Sviluppo tooling interno al team per development e testing. \hfill \textit{(Bash, Perl, Python, Docker)}
+      \item Mentoring e lavorare con nuovi membri per familiarizzarli con il software usato dal team.
+      \item Collaborazione con altri reparti per sviluppo di software legato a diversi aspetti del veicolo.
+    \end{itemize}
+\end{itemize}
+
+\section{Lingue}
+\begin{itemize}
+\item \textbf{Italiano} Madrelingua
+\item \textbf{Inglese} Livello Madrelingua \\ \textit{Certificato British Institute of Florence livelli B1, C1, e C2}
+\end{itemize}
+
+\section{Progetti}
+\begin{itemize}
+\item \textbf{Jelly} \hfill \textit{Interpreter per un linguaggio LISP con libreria standard, module system, sviluppo interattivo, e interoperability con Java tramite Java Reflection} \\
+  \hfill \href{https://github.com/alonzo-bazaar/jelly-less-proto} {\color{linkcolour}\raisebox{-0.05\height}\faGithub \textsc{alonzo-bazaar/jelly-less-proto}}
+\item \textbf{CIRA} \hfill \textit{Reimplementazione in Rust di varie coreutil posix} \\
+  \hfill \href{https://github.com/kirollos-ha/CIRA}{\color{linkcolour}\raisebox{-0.05\height}\faGithub \textsc{kirollos-ha/CIRA}}
+\end{itemize}
+
+\section{Conoscenze Informatiche}
+\begin{itemize}
+\item \textbf{linguaggi}\\
+  C, C++, Rust, Java, Python, Bash, Perl, Scheme, Common Lisp, Clojure, Haskell, Futhark, \\
+  SQL, JavaScript, TypeScript, HTML, CSS, SCSS
+\item \textbf{Sistemi Operativi} Windows, (GNU/)Linux (Debian, Ubuntu, Arch, Fedora, $\dots$)
+\end{itemize}
+\textsc{ROS}(Robot Operating System) 1 e 2, \textsc{PyTorch}, \textsc{Pandas}, \textsc{OpenCL}, \textsc{FreeRTOS}, \textsc{Docker}, \LaTeX
+
+\subsection{Certificazioni}
+\begin{itemize}
+\item Corso di sicurezza sul lavoro generale (4 ore)
+\item Patente B
+\end{itemize}
+
+\vfill
+{\footnotesize Autorizzo il trattamento dei miei dati personali presenti nel curriculum vitae ai sensi del Decreto Legislativo 2018/101 e del GDPR (Regolamento UE 2016/679)}
+
+\end{document}

@@ -1,0 +1,20 @@
+* brutta
+so' studente
+
+develer come azienda mi ha sempre attratto, oltre che per l'aspetto puramente pratico della vicinanza geografica, 
+
+per la passione verso l'open source e verso le tecnologie usate, che condivido
+
+nell'arco della mia carriera universitaria
+web, machine learning, embedded
+
+sono inoltre parte del team di formula student dell'università di firenze ( https://www.firenzerace.it/it ) dove ho approfondito
+
+poi so' sempre stato parecchio autodidatta ho visto per conto mio tipo linux, rust, e tecnologia aliena tipo lisp e haskell
+
+* bella
+Sono studente magistrale di ingegneria informatica presso l'Università degli Studi di Firenze, durante il mio percorso accademico ho avuto modo di approfondire i più vari e disparati aspetti dell'informatica, da sviluppo web, a programmazione schede, ad IoT, a machine learning, oltre ad aver esplorato da autodidatta ulteriori aspetti di questa quali Linux, Rust, Bash e programmazione funzionale.
+
+Faccio inoltre parte del team di formula student affiliato all'unifi ( https://www.firenzerace.it/it ) dove ho lavorato a prima su ROS (https://www.ros.org/ , un message oriented middleware per applicazioni di robotica su linux) a sistemi di monitoraggio del veicolo e sistemi di controllo automatico (un sacco di pid), e poi anche al lato di system integration, interfacciandomi con aspetti più di basso livello come la gestione del CAN Bus e la comunicazione con gli attuatori. fino a mattermi a fare sviluppo schede. 
+
+Develer mi ha sempre attratto come azienda, da un lato per l'aspetto puramente pratico della vicinanza geografica, ma più per le tecnologie usate, la passione verso queste tecnologie, e verso l'open source, che condivido pienamente, oltre che i varii eventi (potete controllare, ero al rustcon a belfiore, bellissimo) e l'ambiente (che da fuori è un po' difficile valutare, ma dal sito, social, e eventi sembra ottimo)
